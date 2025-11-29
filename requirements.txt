@@ -1,0 +1,4 @@
+flask
+pysensibo
+python-dotenv
+# fliclib-linux-hci  # Linux-only, not available on Mac
